@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         TutorOnline — Сценарий звонка
-// @namespace    http://tampermonkey.net/
+// @namespace    https://github.com/limansa2000-lang
 // @version      1.0.0
 // @description  Отдельный семиступенчатый сценарий звонка с сохранением ответов и калькулятором.
 // @author       Limansa
